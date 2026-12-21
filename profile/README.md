@@ -1,26 +1,25 @@
 # Paste Perfect
 
-**Syntax-highlighted code that survives the paste into Word, PowerPoint and Outlook.**
+Copy syntax-highlighted code into Word, PowerPoint or Outlook with colors and indentation intact. Your code stays in your browser.
 
-Most online highlighters lose their colors or indentation once the code lands in an Office document. Paste Perfect inlines every style and rewrites indentation so the snippet looks the same after pasting as it does in the browser. It runs entirely in your browser; your code is never uploaded.
+**[Open Paste Perfect](https://paste-perfect.github.io/paste-perfect/)** &nbsp; &middot; &nbsp; [Try the preview](https://paste-perfect.github.io/paste-perfect-test/) &nbsp; &middot; &nbsp; [Report an issue](https://github.com/paste-perfect/paste-perfect/issues)
 
-### [Open Paste Perfect →](https://paste-perfect.github.io/paste-perfect/)
+[![TypeScript code highlighted in Paste Perfect](https://raw.githubusercontent.com/paste-perfect/.github/main/profile/screenshot.png)](https://paste-perfect.github.io/paste-perfect/)
 
-[![Paste Perfect highlighting a TypeScript snippet](screenshot.png)](https://paste-perfect.github.io/paste-perfect/)
+## Copy a snippet
 
-## What it does
+1. Paste your code and choose a language and theme.
+2. Adjust indentation and line numbers. For supported languages, you can also format the code with Prettier.
+3. Copy with formatting for Office, or choose plain text to copy just the code.
 
-- **Copy with formatting**: colors, fonts and indentation are inlined, so Office keeps them.
-- **Many languages and themes**: Prism.js grammars load on demand, with light and dark themes.
-- **Optional auto-formatting**: Prettier tidies supported languages before highlighting.
-- **Office-aware indentation**: spaces, tabs or non-breaking spaces, plus optional line numbers.
-- **Plain-text mode**: copy without HTML when you only need clean text.
+## Repositories and checks
 
-## Repositories
+| Repository | What lives here | Latest checks |
+| --- | --- | --- |
+| [paste-perfect](https://github.com/paste-perfect/paste-perfect) | Application source, tests and releases | [![paste-perfect main ci](https://github.com/paste-perfect/paste-perfect/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paste-perfect/paste-perfect/actions/workflows/ci.yml?query=branch%3Amain) |
+| [paste-perfect-test](https://github.com/paste-perfect/paste-perfect-test) | [Preview site](https://paste-perfect.github.io/paste-perfect-test/) built from `dev` | [![paste-perfect dev verify-preview](https://github.com/paste-perfect/paste-perfect/actions/workflows/verify-preview.yml/badge.svg?branch=dev)](https://github.com/paste-perfect/paste-perfect/actions/workflows/verify-preview.yml?query=branch%3Adev) |
+| [.github](https://github.com/paste-perfect/.github) | This organization profile | No workflow |
 
-| Repository                                                                | Purpose                                                                                   |
-| ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [paste-perfect](https://github.com/paste-perfect/paste-perfect)           | The Angular app, CI and releases. Issues and PRs go here.                                 |
-| [paste-perfect-test](https://github.com/paste-perfect/paste-perfect-test) | [Preview build](https://paste-perfect.github.io/paste-perfect-test/) of the `dev` branch. |
+The first badge tracks production builds on `main`. The second checks the deployed preview. Both workflows run in the application repository.
 
-Ideas and bug reports are welcome in the [issue tracker](https://github.com/paste-perfect/paste-perfect/issues). Paste Perfect is [MIT licensed](https://github.com/paste-perfect/paste-perfect/blob/dev/LICENSE).
+[Set up locally](https://github.com/paste-perfect/paste-perfect/blob/dev/CONTRIBUTING.md) &middot; [Development builds](https://github.com/paste-perfect/paste-perfect/actions/workflows/ci.yml?query=branch%3Adev) &middot; [Releases](https://github.com/paste-perfect/paste-perfect/releases) &middot; [MIT license](https://github.com/paste-perfect/paste-perfect/blob/dev/LICENSE)
